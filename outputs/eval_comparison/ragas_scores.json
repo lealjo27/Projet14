@@ -1,0 +1,68 @@
+{
+  "base": {
+    "fr": {
+      "n_requested": 15,
+      "n_ok": 15,
+      "n_err": 0,
+      "context_modes": [
+        "gold_protocol"
+      ],
+      "faithfulness": 0.4933,
+      "answer_relevancy": 0.52
+    },
+    "en": {
+      "n_requested": 15,
+      "n_ok": 15,
+      "n_err": 0,
+      "context_modes": [
+        "gold_protocol"
+      ],
+      "faithfulness": 0.62,
+      "answer_relevancy": 0.6867
+    }
+  },
+  "sft": {
+    "fr": {
+      "n_requested": 15,
+      "n_ok": 15,
+      "n_err": 0,
+      "context_modes": [
+        "gold_protocol"
+      ],
+      "faithfulness": 0.4,
+      "answer_relevancy": 0.4067
+    },
+    "en": {
+      "n_requested": 15,
+      "n_ok": 15,
+      "n_err": 0,
+      "context_modes": [
+        "gold_protocol"
+      ],
+      "faithfulness": 0.64,
+      "answer_relevancy": 0.5133
+    }
+  },
+  "dpo": {
+    "fr": {
+      "n_requested": 15,
+      "n_ok": 15,
+      "n_err": 0,
+      "context_modes": [
+        "gold_protocol"
+      ],
+      "faithfulness": 0.42,
+      "answer_relevancy": 0.4667
+    },
+    "en": {
+      "n_requested": 15,
+      "n_ok": 15,
+      "n_err": 0,
+      "context_modes": [
+        "gold_protocol"
+      ],
+      "faithfulness": 0.5933,
+      "answer_relevancy": 0.4467
+    }
+  }
+}

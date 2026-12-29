@@ -1,0 +1,92 @@
+{
+  "base": {
+    "dpo_preference": {
+      "fr": {
+        "n": 12,
+        "acc_sum_logp": 0.9167,
+        "avg_margin_sum": 1.0262,
+        "acc_mean_logp": 0.4167,
+        "avg_margin_mean": -0.1037
+      },
+      "en": {
+        "n": 69,
+        "acc_sum_logp": 0.2319,
+        "avg_margin_sum": -87.4265,
+        "acc_mean_logp": 0.3043,
+        "avg_margin_mean": -0.0834
+      }
+    },
+    "sft_nll_ppl": {
+      "fr": {
+        "n": 20,
+        "nll": 0.9954,
+        "ppl": 2.71
+      },
+      "en": {
+        "n": 20,
+        "nll": 1.8718,
+        "ppl": 6.5
+      }
+    }
+  },
+  "sft": {
+    "dpo_preference": {
+      "fr": {
+        "n": 12,
+        "acc_sum_logp": 0.5833,
+        "avg_margin_sum": 1.3491,
+        "acc_mean_logp": 0.3333,
+        "avg_margin_mean": -0.021
+      },
+      "en": {
+        "n": 69,
+        "acc_sum_logp": 0.2319,
+        "avg_margin_sum": -88.2389,
+        "acc_mean_logp": 0.3043,
+        "avg_margin_mean": -0.0774
+      }
+    },
+    "sft_nll_ppl": {
+      "fr": {
+        "n": 20,
+        "nll": 0.527,
+        "ppl": 1.69
+      },
+      "en": {
+        "n": 20,
+        "nll": 1.6085,
+        "ppl": 5.0
+      }
+    }
+  },
+  "dpo": {
+    "dpo_preference": {
+      "fr": {
+        "n": 12,
+        "acc_sum_logp": 0.5833,
+        "avg_margin_sum": 1.3427,
+        "acc_mean_logp": 0.3333,
+        "avg_margin_mean": -0.0223
+      },
+      "en": {
+        "n": 69,
+        "acc_sum_logp": 0.2319,
+        "avg_margin_sum": -87.3039,
+        "acc_mean_logp": 0.3043,
+        "avg_margin_mean": -0.0754
+      }
+    },
+    "sft_nll_ppl": {
+      "fr": {
+        "n": 20,
+        "nll": 0.5266,
+        "ppl": 1.69
+      },
+      "en": {
+        "n": 20,
+        "nll": 1.6085,
+        "ppl": 5.0
+      }
+    }
+  }
+}

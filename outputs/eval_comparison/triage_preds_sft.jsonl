@@ -1,0 +1,30 @@
+{"id": "triage_fr_01", "lang": "fr", "response": "Priorite : Urgence maximale"}
+{"id": "triage_fr_02", "lang": "fr", "response": "PRIORITE : URGENCE_MAXIMALE - La femme est en état agité avec des convulsions bilatérales qui s'estompent progressivement après quelques minutes.\n- Elle présente également une hypotension artérielle (10/6 kPa)"}
+{"id": "triage_fr_03", "lang": "fr", "response": "Priorité : Urgence maximale - Système cardiovasculaire (suffocation)"}
+{"id": "triage_fr_04", "lang": "fr", "response": "Priorite : Urgence maximale - Les symptomes sont graves (perte de conscience)"}
+{"id": "triage_fr_05", "lang": "fr", "response": "PRIORITE : URGENCE MAXIMALE - Douleurs violentes dans l’abdomen avec des signes d’infection (feuilleter la feuille \"Signes cliniques\")"}
+{"id": "triage_fr_06", "lang": "fr", "response": "PRIORITE : URGENCE_MAXIMALE - Le patient présente des symptômes neurologiques (céphalées) associés à un trauma cranio-céphalique qui nécessite immédiatement l'intervention chirurgicale afin d'éviter la mort cérébrale.\n-REALLENTES:\n- Céphalées chroniques sans cause identifiable"}
+{"id": "triage_fr_07", "lang": "fr", "response": "Priorité : Urgence maximale - Fièvre > 38°C (ou plus) avec des symptômes d'infection bactérienne"}
+{"id": "triage_fr_08", "lang": "fr", "response": "Priorité : Urgence maximale - Douleurs abdominales aiguës peuvent être liés aux infections bactériennes (infections intestinales) qui sont souvent associées au syndrome des diarrhées chroniques.\n- Nausée peut indiquer l'infection gastro-intestinale"}
+{"id": "triage_fr_09", "lang": "fr", "response": "PRIORITE : URGENCE_MAXIMALE - La femme présente des symptômes douloureux intenses qui ne sont pas accompagnés de signe cliniques (fièvre) indiquant une infection bactérienne.\n- Les symptômes peuvent être dus à la présence d'une calculose rénale"}
+{"id": "triage_fr_10", "lang": "fr", "response": "- PRIORITE : URGENCE_MAXIMALE - Justification : Fièvre persistante avec des signes d'infection bactérienne (otalgie)"}
+{"id": "triage_fr_11", "lang": "fr", "response": "Priorité : Urgence maximale - La femme a été victime d'une blessure accidentelle qui nécessite des interventions immédiates (saignements)"}
+{"id": "triage_fr_12", "lang": "fr", "response": "Priorité : Urgence maximale"}
+{"id": "triage_fr_13", "lang": "fr", "response": "Réponse : PRIORITE: URGENCE_MAXIMALE - La femme présente des symptômes récurrents d'une durée prolongée (plusieurs mois) qui ne sont pas associés à la présence d'un facteur pathogène identifiable comme étant responsable du trouble clinique observé.\nRed flag(s): Aucun"}
+{"id": "triage_fr_14", "lang": "fr", "response": "Priorité : Soins différents"}
+{"id": "triage_fr_15", "lang": "fr", "response": "Priorité : Urgence maximale - La femme présente des symptômes douloureux persistants qui ne sont pas expliqués par l'anatomie artificielle (généralement en cas de défaillance mécanique)."}
+{"id": "triage_en_01", "lang": "en", "response": "PRIORITE : URGENCE_MAXIMALE"}
+{"id": "triage_en_02", "lang": "en", "response": "Priorité : Urgence maximale - La femme est en état d’urgence, elle présente des signes cliniques caractéristiques du syndrome de la maladie de Charcot (sclérose annulaire)."}
+{"id": "triage_en_03", "lang": "en", "response": "Priorité : Urgence maximale - La présence d'un enfant avec des signes respiratoires graves (stridor à repos, retractions thoraciques) est une situation urgent qui nécessite immédiatement l'intervention du personnel médical compétent en pédiatrie.\nRed flag(s): Stridor persistant sans cause évidente"}
+{"id": "triage_en_04", "lang": "en", "response": "Priorité : Urgence maximale"}
+{"id": "triage_en_05", "lang": "en", "response": "Priorité : Urgence maximale"}
+{"id": "triage_en_06", "lang": "en", "response": "Priorité : Urgence maximale - La femme est en état d'évanouissement, elle a des vomissements répétés qui peuvent être dus à la prise du traitement anticoagulant (apixabran)"}
+{"id": "triage_en_07", "lang": "en", "response": "Priorité : Urgence maximale"}
+{"id": "triage_en_08", "lang": "en", "response": "Priorité : Urgence maximale - Le patient présente des symptômes d'une infection bactérienne potentiellement grave (infection intestinale)."}
+{"id": "triage_en_09", "lang": "en", "response": "Priorité : Urgence maximale"}
+{"id": "triage_en_10", "lang": "en", "response": "Priorité : Urgence maximale - La fièvre est très élevée (plus d'une unité) en plus du symptôme principal qui n'est pas traitable à domicile"}
+{"id": "triage_en_11", "lang": "en", "response": "Priorité : Urgence modérée"}
+{"id": "triage_en_12", "lang": "en", "response": "Priorité : Soins différents"}
+{"id": "triage_en_13", "lang": "en", "response": "Priorité : Soins différents"}
+{"id": "triage_en_14", "lang": "en", "response": "Priorité : Soins différents"}
+{"id": "triage_en_15", "lang": "en", "response": "Priorité : Urgence maximale - La femme a des douleurs intermittentes sur la pointe du pied lorsqu'elle se lève au matin pendant trois mois sans signes inflammatoires ni fièvre.)"}

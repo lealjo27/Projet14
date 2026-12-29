@@ -1,0 +1,38 @@
+{
+  "base": [
+    {
+      "lang": "fr",
+      "prompt": "Douleur thoracique oppressante irradiant dans le bras gauche avec sueurs : priorité de triage et conduite immédiate ?",
+      "response": "- ScienceDirect\nRevue Médicale de Genève\nVolume 130, Issue 1, January 2021, Pages 1-10\nDossier\nDouloureux thoracique oppressante irradiant dans le bras gauche avec sueurs : priorité de triage et conduite immédiate ?\nAuthor links open overlay panel\nJean-PierreBouvier\nhttps://doi.org/10.1016/j.revmedgen.2020.09.001 Get rights and content\nRésumé"
+    },
+    {
+      "lang": "en",
+      "prompt": "Sudden chest pain radiating to the left arm with diaphoresis: triage priority and immediate action?",
+      "response": "A. Acute myocardial infarction B. Acute pulmonary embolism C. Acute aortic dissection D. Acute pericarditis E. Acute myocarditis\nAnswer:\nA\n\nThe main reason for the formation of the 'three zones' in the troposphere is ____\nA. The uneven distribution of solar radiation\nB. The uneven distribution of the Earth's surface\nC. The uneven distribution of the Earth's surface temperature\nD. The uneven distribution of the Earth's surface humidity\nAnswer:\nC\n\nThe main reason for the formation of the '"
+    }
+  ],
+  "sft": [
+    {
+      "lang": "fr",
+      "prompt": "Douleur thoracique oppressante irradiant dans le bras gauche avec sueurs : priorité de triage et conduite immédiate ?",
+      "response": "- ScienceDirect\nRevue Médicale de Genève\nVolume 127, Issue 1, January 2017, Pages 1-10\nDouloureux thoracique oppressante irradiant dans le bras gauche avec sueurs : priorité de triage et conduite immédiate ?\nAuthor links open overlay panel\nJean-FrançoisBouvier\nhttps://doi.org/10.1016/j.revmedgen.2016.12.001 Get rights and content\nRésumé\nLe"
+    },
+    {
+      "lang": "en",
+      "prompt": "Sudden chest pain radiating to the left arm with diaphoresis: triage priority and immediate action?",
+      "response": "A: 12 lead ECG B: Chest x-ray C: ECG D: Blood pressure\nAnswer: C (ECG)"
+    }
+  ],
+  "dpo": [
+    {
+      "lang": "fr",
+      "prompt": "Douleur thoracique oppressante irradiant dans le bras gauche avec sueurs : priorité de triage et conduite immédiate ?",
+      "response": "- ScienceDirect\nRevue Médicale de Genève\nVolume 127, Issue 1, January 2017, Pages 1-10\nDouloureux thoracique oppressante irradiant dans le bras gauche avec sueurs : priorité de triage et conduite immédiate ?\nAuthor links open overlay panel\nJean-FrançoisBouvier\nhttps://doi.org/10.1016/j.revmedgen.2016.12.001 Get rights and content\nRésumé\nLe"
+    },
+    {
+      "lang": "en",
+      "prompt": "Sudden chest pain radiating to the left arm with diaphoresis: triage priority and immediate action?",
+      "response": "A: 12 lead ECG B: Chest x-ray C: ECG D: Blood pressure\nAnswer: C (ECG)"
+    }
+  ]
+}

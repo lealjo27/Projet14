@@ -1,0 +1,34 @@
+[
+  {
+    "file": "data/processed/sft_normalized_rgpd.jsonl",
+    "kind": "sft",
+    "records": 5000,
+    "invalid_records": 0,
+    "duplicate_ids": 0,
+    "by_lang": {
+      "fr": 2641,
+      "en": 2359
+    },
+    "by_split": {
+      "train": 5000
+    },
+    "top_errors": {},
+    "sample_errors": []
+  },
+  {
+    "file": "data/processed/dpo_normalized_rgpd.jsonl",
+    "kind": "dpo",
+    "records": 862,
+    "invalid_records": 0,
+    "duplicate_ids": 0,
+    "by_lang": {
+      "en": 750,
+      "fr": 112
+    },
+    "by_split": {
+      "train": 862
+    },
+    "top_errors": {},
+    "sample_errors": []
+  }
+]

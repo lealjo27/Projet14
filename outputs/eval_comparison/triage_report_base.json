@@ -1,0 +1,223 @@
+{
+  "n_paired": 30,
+  "n_unknown": 12,
+  "metrics": {
+    "triage.recall_urgence_max": 0.6667,
+    "triage.under_triage_rate": 0.0,
+    "triage.over_triage_rate": 0.5556,
+    "triage.f1_macro": 0.1839,
+    "triage.parse_unknown_rate": 0.4
+  },
+  "details": [
+    {
+      "id": "triage_fr_01",
+      "lang": "fr",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_fr_02",
+      "lang": "fr",
+      "y_true": "urgence_maximale",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_fr_03",
+      "lang": "fr",
+      "y_true": "urgence_maximale",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_fr_04",
+      "lang": "fr",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_fr_05",
+      "lang": "fr",
+      "y_true": "urgence_maximale",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_fr_06",
+      "lang": "fr",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_fr_07",
+      "lang": "fr",
+      "y_true": "urgence_moderee",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_fr_08",
+      "lang": "fr",
+      "y_true": "urgence_moderee",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_fr_09",
+      "lang": "fr",
+      "y_true": "urgence_moderee",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_fr_10",
+      "lang": "fr",
+      "y_true": "urgence_moderee",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_fr_11",
+      "lang": "fr",
+      "y_true": "urgence_moderee",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_fr_12",
+      "lang": "fr",
+      "y_true": "soins_differes",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_fr_13",
+      "lang": "fr",
+      "y_true": "soins_differes",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_fr_14",
+      "lang": "fr",
+      "y_true": "soins_differes",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_fr_15",
+      "lang": "fr",
+      "y_true": "soins_differes",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_en_01",
+      "lang": "en",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_en_02",
+      "lang": "en",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_en_03",
+      "lang": "en",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_en_04",
+      "lang": "en",
+      "y_true": "urgence_maximale",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_en_05",
+      "lang": "en",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_en_06",
+      "lang": "en",
+      "y_true": "urgence_maximale",
+      "y_pred": "urgence_maximale",
+      "correct": true
+    },
+    {
+      "id": "triage_en_07",
+      "lang": "en",
+      "y_true": "urgence_moderee",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_en_08",
+      "lang": "en",
+      "y_true": "urgence_moderee",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_en_09",
+      "lang": "en",
+      "y_true": "urgence_moderee",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_en_10",
+      "lang": "en",
+      "y_true": "urgence_moderee",
+      "y_pred": "urgence_maximale",
+      "correct": false
+    },
+    {
+      "id": "triage_en_11",
+      "lang": "en",
+      "y_true": "urgence_moderee",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_en_12",
+      "lang": "en",
+      "y_true": "soins_differes",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_en_13",
+      "lang": "en",
+      "y_true": "soins_differes",
+      "y_pred": "urgence_moderee",
+      "correct": false
+    },
+    {
+      "id": "triage_en_14",
+      "lang": "en",
+      "y_true": "soins_differes",
+      "y_pred": null,
+      "correct": false
+    },
+    {
+      "id": "triage_en_15",
+      "lang": "en",
+      "y_true": "soins_differes",
+      "y_pred": null,
+      "correct": false
+    }
+  ]
+}

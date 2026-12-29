@@ -1,0 +1,17 @@
+Lancer MLFLOW
+
+.venv-mlflow/bin/mlflow ui \
+  --backend-store-uri sqlite:///mlflow.db \
+  --default-artifact-root ./mlruns \
+  --port 5000
+  
+  Lancer ollama sur CPU uniquement : 
+
+  OLLAMA_NO_GPU=1 \
+OLLAMA_NUM_GPU=0 \
+OLLAMA_VULKAN=0 \
+HIP_VISIBLE_DEVICES="" \
+ROCR_VISIBLE_DEVICES="" \
+CUDA_VISIBLE_DEVICES="" \
+ollama serve
+

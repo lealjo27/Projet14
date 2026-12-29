@@ -1,0 +1,42 @@
+# Environnements virtuels (uv / venv)
+.venv/
+.venv-mlflow/
+.venv-qwen3/
+.venv-*/
+
+# Caches Python & outils
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Données brutes, volumineuses et sorties intermédiaires
+data/ultramedical-preference/*.parquet
+data/frenchmedmcqa/
+data/medquad/
+data/mediqa/
+data/processed/*.jsonl
+data/processed/splits/
+data/raw/
+old/
+
+# Sorties d'entraînement (checkpoints / poids LoRA / optimiseurs)
+outputs/sft_qwen3_1_7b_lora/
+outputs/dpo_qwen3_1_7b_lora/
+outputs/eval_triage/
+
+# Tracking MLflow local
+mlflow.db
+mlflow.db-*
+mlruns/
+
+# Secrets, clés et fichiers locaux
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
